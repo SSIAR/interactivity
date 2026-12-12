@@ -44,4 +44,6 @@ These terms should be read alongside GitHub's Terms of Service and any applicabl
 **Sri Sri Institute for Advanced Research (SSIAR)**  
 The Art of Living Research Wing  
 https://research.artofliving.org/
-Terms of Use: https://research.artofliving.org/terms-of-use
+
+Terms of Use
+https://research.artofliving.org/terms-of-use
